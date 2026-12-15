@@ -1,3 +1,7 @@
+> **Credit:** the skeleton code below (TinyOS/nesC project layout, `lib/`, `dataStructures/`, `noise/`, `topo/`, the
+> Python test harness and this README) was provided by the CSE160 course staff. My work is the networking project built
+> on top of it.
+
 # Introduction
 This skeleton code is the basis for the CSE160 network project. Additional documentation
 on what is expected will be provided as the school year continues.
